@@ -56,9 +56,11 @@ The scanner prints JSON findings (`block` / `warn`, rule, file, line, excerpt):
 | 1 | At least one blocking finding. |
 | 2 | The scan did not run: bad path, read error, or no files. |
 
-It is a best-effort pattern matcher. Rewording or obfuscation can get past it, and
+It is a best-effort pattern matcher, and its wording rules are English only. Rewording or obfuscation can get past it, and
 text that quotes attacks, such as this skill's own documentation, gets flagged.
-`.git` is reported but not scanned. The scanner supports the audit; the agent
+`.git` is reported but not scanned. A scan stops at 30 seconds, 5,000 files, 20 MB
+or 5,000 findings and reports a blocking `scan-limit` finding, because the rest
+was not inspected. The scanner supports the audit; the agent
 still reads every file.
 
 ## Principles
