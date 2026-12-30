@@ -1,1 +1,29 @@
-{"agentskills":{"skill-guard":"skills/skill-guard"},"author":"Sajjad Taghilou","description":"Audit an agent skill before installing it: hidden instructions, credential harvesting, remote-code execution, provenance. Fail closed, evidence first.","engines":{"node":">=18"},"files":["skills","README.md","LICENSE"],"homepage":"https://sajjadtaghilou.com","keywords":["agent-skills","skill","security","audit","claude","codex","cursor"],"license":"MIT","name":"@sajjadtaghilou/skill-guard","scripts":{"test":"node tests/scan.test.mjs"},"version":"0.1.0"}
+{
+  "name": "@sajjadtaghilou/skill-guard",
+  "version": "0.1.0",
+  "description": "Audit an agent skill before installing it: hidden instructions, credential harvesting, remote-code execution, provenance. Fail closed, evidence first.",
+  "keywords": ["agent-skills", "skill", "security", "audit", "claude", "codex", "cursor"],
+  "homepage": "https://sajjadtaghilou.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sajjadtaghilou/skill-guard.git"
+  },
+  "license": "MIT",
+  "author": "Sajjad Taghilou",
+  "bin": {
+    "skill-guard": "skills/skill-guard/scripts/scan.mjs"
+  },
+  "files": ["skills", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node tests/scan.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "agentskills": {
+    "skill-guard": "skills/skill-guard"
+  }
+}
